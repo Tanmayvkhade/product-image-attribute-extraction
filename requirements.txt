@@ -1,0 +1,7 @@
+# Shared notebook dependencies; model-specific setup is documented in README.md.
+jupyterlab
+pandas
+numpy
+pillow
+requests
+jiwer

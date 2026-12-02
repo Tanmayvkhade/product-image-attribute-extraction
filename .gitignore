@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+data/
+outputs/
+images/
+*.csv
+*.keras
+*.h5
+*.pth
+*.pt
+*.safetensors
